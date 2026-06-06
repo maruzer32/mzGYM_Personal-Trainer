@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Trainer | Tu Éxito Fitness</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Encabezado / Navegación -->
+    <header class="header">
+        <div class="logo">RMZ Personal Trainer</div>
+        <nav class="nav">
+            <a href="#inicio">Inicio</a>
+            <a href="#galeria">Galería</a>
+            <a href="#tarifas">Tarifas</a>
+            <a href="#contacto">Contacto</a>
+            <a href="que-hago.html">Qué Hago</a>
+            <a href="beneficios.html">Beneficios</a>
+            <a href="nutricion.html">Nutrición</a>
+            <a href="landing.html"
+                style="color: #ff6600; font-weight: bold; font-size: 18px; margin-left: 20px;">Importante</a>
+
+        </nav>
+    </header>
+
+    <!-- Sección Principal con Carrusel -->
+    <section id="inicio" class="hero">
+        <div class="hero-carousel">
+            <div class="hero-slide active">
+                <img src="img/20 principal01.png" alt="Entrenamiento principal 1">
+            </div>
+            <div class="hero-slide">
+                <img src="img/21 principal02.png" alt="Entrenamiento principal 2">
+            </div>
+            <div class="hero-slide">
+                <img src="img/22 principal03.png" alt="Entrenamiento principal 3">
+            </div>
+            <div class="hero-slide">
+                <img src="img/23 principal04.png" alt="Entrenamiento principal 4">
+            </div>
+            <button class="hero-btn prev" onclick="moveHeroSlide(-1)">&#10094;</button>
+            <button class="hero-btn next" onclick="moveHeroSlide(1)">&#10095;</button>
+            <div class="hero-indicators"></div>
+        </div>
+        <div class="hero-content">
+            <h1>Transforma tu Cuerpo y tu Mente</h1>
+            <p>Entrenamientos personalizados adaptados a tus objetivos y estilo de vida.</p>
+            <a href="#contacto" class="btn">Empieza Ahora</a>
+        </div>
+    </section>
+
+    <!-- Sección del Carrusel de Fotos -->
+    <section id="galeria" class="carousel-section">
+        <h2>Gimnasia y Entrenamiento a Medida</h2>
+        <p>Desliza para ver las instalaciones y el ambiente de trabajo</p>
+
+        <div class="carousel-container">
+            <div class="carousel-slide">
+                <img src="img/01 BiciFija.png" alt="Entrenamiento en bici fija">
+                <img src="img/02 eliptico.png" alt="Entrenamiento en elíptico">
+                <img src="img/03 remo.png" alt="Máquina de remo">
+                <img src="img/04 bolsaKick.png" alt="Entrenamiento de kick boxing">
+                <img src="img/05 bolsaKick.png" alt="Práctica con bolsa de boxeo">
+                <img src="img/06 sentadaGamba.png" alt="Ejercicio de abdominales en colchoneta">
+                <img src="img/07 mancuernas.png" alt="Levantamiento de mancuernas">
+                <img src="img/08 mancuernas.png" alt="Rutina de fuerza con mancuernas">
+            </div>
+
+            <div class="carousel-indicators"></div>
+
+            <!-- Botones para navegar por el carrusel -->
+            <button class="carousel-btn prev" onclick="moveSlide(-1)">&#10094;</button>
+            <button class="carousel-btn next" onclick="moveSlide(1)">&#10095;</button>
+        </div>
+    </section>
+    <!-- Sección de Planes y Tarifas -->
+    <section id="tarifas" class="tarifas">
+        <h2>Planes y Tarifas</h2>
+        <div class="tabla-contenedor">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Frecuencia</th>
+                        <th>Clase Suelta</th>
+                        <th>Plan Mensual (20% OFF)</th>
+                        <th>Plan 3 Meses (30% OFF)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>1 Clase</strong></td>
+                        <td>$15.000</td>
+                        <td>—</td>
+                        <td>—</td>
+                    </tr>
+                    <tr>
+                        <td><strong>2 Veces x Semana</strong><br><small>(8 clases/mes)</small></td>
+                        <td>—</td>
+                        <td><span class="precio">$96.000</span></td>
+                        <td><span class="precio-pack">$252.000</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>3 Veces x Semana</strong><br><small>(12 clases/mes)</small></td>
+                        <td>—</td>
+                        <td><span class="precio">$144.000</span></td>
+                        <td><span class="precio-pack">$378.000</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section id="contacto" class="contacto">
+        <div class="contacto-flex-contenedor">
+
+            <!-- Lado Izquierdo: Tu Formulario -->
+            <div class="form-container">
+                <h2>¿LISTO PARA EL CAMBIO?</h2>
+                <p>Completa tus datos y armamos tu plan a medida.</p>
+
+                <form id="trainerForm">
+                    <div class="form-group">
+                        <label for="nombre">Nombre y Apellido:</label>
+                        <input type="text" id="nombre" name="nombre" required placeholder="XXXXXXXX YYYY ZZZZZZZ">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="whatsapp">Teléfono / WhatsApp:</label>
+                        <input type="tel" id="whatsapp" name="whatsapp" required placeholder="261-XXXXXXX">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="plan">Plan de Interés:</label>
+                        <select id="plan" name="plan" required>
+                            <option value="" disabled selected>Selecciona un plan</option>
+                            <option value="Mensual-2v">Plan Mensual (2 Veces x Semana)</option>
+                            <option value="Mensual-3v">Plan Mensual (3 Veces x Semana)</option>
+                            <option value="Trimestral-2v">Plan 3 Meses (2 Veces x Semana)</option>
+                            <option value="Trimestral-3v">Plan 3 Meses (3 Veces x Semana)</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Enviar Solicitud</button>
+                </form>
+            </div>
+
+            <!-- Lado Derecho: Tu Foto en la Montaña y el Reproductor de Audio -->
+            <div class="foto-perfil-container">
+                <img src="img/00-benchu.png" alt="RMZ Personal Trainer" class="foto-entrenador">
+
+                <!-- REPRODUCTOR DE AUDIO CON TU TEMA -->
+                <div class="audio-contenedor">
+                    <p>🎵 Escuchá el tema motivacional:</p>
+                    <audio controls>
+                        <source src="img/7salvame.mp3" type="audio/mpeg">
+                        Tu navegador no soporta este elemento de audio.
+                    </audio>
+                </div>
+            </div>
+
+    </section>
+
+
+    <!-- Código de control para el Carrusel y el Formulario de Correo -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
